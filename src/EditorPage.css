@@ -1,0 +1,539 @@
+/* ================================
+   EDITOR PAGE LAYOUT
+   ================================ */
+
+.editor-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.editor-top-toolbar {
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 12px 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.toolbar-top-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.menu-toggle {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.menu-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.menu-toggle:active {
+  transform: translateY(0);
+}
+
+/* Main Editor Content */
+.editor-main {
+  display: flex;
+  flex: 1;
+  gap: 15px;
+  padding: 15px;
+  overflow: hidden;
+}
+
+/* Left Tools Panel */
+.editor-tools-panel {
+  width: 320px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.editor-tools-panel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.editor-tools-panel::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.editor-tools-panel::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 3px;
+}
+
+/* Canvas Area - Main content */
+.editor-canvas-area {
+  flex: 1;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-width: 0;
+}
+
+/* Empty State */
+.empty-state {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #999;
+}
+
+.empty-state-content {
+  max-width: 500px;
+  padding: 40px;
+}
+
+.empty-state-content h2 {
+  font-size: 32px;
+  color: #667eea;
+  margin-bottom: 10px;
+}
+
+.empty-state-content p {
+  font-size: 16px;
+  color: #999;
+  margin-bottom: 30px;
+}
+
+.empty-state-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.step {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.step-number {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-weight: 700;
+}
+
+.step p {
+  margin: 0;
+  color: #666;
+  line-height: 1.5;
+}
+
+.step strong {
+  color: #333;
+}
+
+/* Canvas Wrapper */
+.canvas-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+}
+
+.canvas-wrapper canvas {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Right Info Panel */
+.editor-info-panel {
+  width: 280px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.editor-info-panel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.editor-info-panel::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.editor-info-panel::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 3px;
+}
+
+.info-section {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.info-section h3 {
+  margin: 0 0 12px 0;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #667eea;
+  letter-spacing: 0.5px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  font-size: 13px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-item label {
+  font-weight: 600;
+  color: #333;
+}
+
+.info-item span {
+  font-weight: 500;
+  color: #666;
+}
+
+.info-item span.yes {
+  color: #4caf50;
+  font-weight: 700;
+}
+
+.info-item span.no {
+  color: #f44336;
+  font-weight: 700;
+}
+
+.text-preview {
+  font-style: italic;
+  color: #667eea;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.shortcuts {
+  font-size: 12px;
+}
+
+.shortcuts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.shortcuts-list li {
+  padding: 6px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #666;
+}
+
+kbd {
+  background: #333;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-family: monospace;
+  font-weight: 600;
+}
+
+/* ================================
+   TOOLBAR STYLES (overrides from Toolbar.jsx)
+   ================================ */
+
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.toolbar-section {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.toolbar-section h3 {
+  margin: 0 0 10px 0;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #667eea;
+  letter-spacing: 0.5px;
+}
+
+.toolbar-section button {
+  width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.toolbar-section button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.toolbar-section button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.toolbar-section button.active {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  box-shadow: 0 4px 12px rgba(118, 75, 162, 0.4);
+}
+
+.toolbar-section label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.toolbar-section input[type="range"] {
+  flex: 1;
+  cursor: pointer;
+}
+
+.toolbar-section input[type="color"] {
+  cursor: pointer;
+}
+
+/* ================================
+   HISTORY CONTROLS
+   ================================ */
+
+.history-controls {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.history-info {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.history-btn {
+  width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.history-btn:last-child {
+  margin-bottom: 0;
+}
+
+.history-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.history-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+   ================================ */
+
+@media (max-width: 1400px) {
+  .editor-tools-panel {
+    width: 280px;
+  }
+
+  .editor-info-panel {
+    width: 250px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .editor-main {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .editor-tools-panel {
+    width: 260px;
+  }
+
+  .editor-info-panel {
+    width: 220px;
+  }
+
+  .editor-top-toolbar {
+    padding: 8px 12px;
+    gap: 12px;
+  }
+
+  .menu-toggle {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .editor-main {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .editor-tools-panel {
+    width: 100%;
+    max-height: 200px;
+    overflow-x: auto;
+    overflow-y: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .editor-info-panel {
+    width: 100%;
+    max-height: 150px;
+    overflow-x: auto;
+    overflow-y: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .editor-canvas-area {
+    min-height: 300px;
+  }
+
+  .toolbar-section {
+    flex: 1 1 calc(50% - 5px);
+    min-width: 200px;
+  }
+
+  .info-section {
+    flex: 1 1 calc(50% - 5px);
+    min-width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .editor-top-toolbar {
+    padding: 6px 8px;
+  }
+
+  .menu-toggle {
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+
+  .editor-main {
+    padding: 5px;
+  }
+
+  .editor-canvas-area {
+    min-height: 250px;
+    padding: 10px;
+  }
+
+  .toolbar-section {
+    flex: 1 1 100%;
+    min-width: auto;
+  }
+
+  .info-section {
+    flex: 1 1 100%;
+    min-width: auto;
+  }
+
+  .empty-state-content {
+    padding: 20px;
+  }
+
+  .empty-state-content h2 {
+    font-size: 24px;
+  }
+}

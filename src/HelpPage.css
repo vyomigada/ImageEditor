@@ -1,0 +1,348 @@
+/* ================================
+   HELP PAGE LAYOUT
+   ================================ */
+
+.help-page {
+  width: 100%;
+  min-height: 100%;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 40px 20px;
+}
+
+.help-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+}
+
+.help-content {
+  color: #333;
+}
+
+.help-content h1 {
+  color: #667eea;
+  font-size: 32px;
+  margin: 0 0 30px 0;
+  font-weight: 700;
+  text-align: center;
+}
+
+.help-content h2 {
+  color: #667eea;
+  font-size: 24px;
+  margin: 40px 0 20px 0;
+  font-weight: 700;
+  border-bottom: 3px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.help-content h3 {
+  color: #764ba2;
+  font-size: 18px;
+  margin: 20px 0 10px 0;
+  font-weight: 600;
+}
+
+.help-content h4 {
+  color: #764ba2;
+  font-size: 15px;
+  margin: 12px 0 6px 0;
+  font-weight: 600;
+}
+
+/* Help Section */
+.help-section {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+}
+
+.help-section:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.help-section p {
+  line-height: 1.8;
+  color: #555;
+  margin: 12px 0;
+  font-size: 15px;
+}
+
+.help-section ol,
+.help-section ul {
+  margin: 15px 0;
+  padding-left: 25px;
+  line-height: 1.8;
+}
+
+.help-section li {
+  margin: 8px 0;
+  color: #555;
+  font-size: 15px;
+}
+
+.help-section strong {
+  color: #333;
+  font-weight: 700;
+}
+
+.help-section em {
+  color: #667eea;
+  font-style: italic;
+}
+
+/* Tool Cards */
+.tool-card {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-left: 4px solid #667eea;
+  padding: 20px;
+  border-radius: 6px;
+  margin: 15px 0;
+  transition: all 0.3s ease;
+}
+
+.tool-card:hover {
+  border-left-color: #764ba2;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.15);
+  transform: translateX(4px);
+}
+
+.tool-card h3 {
+  margin: 0 0 10px 0;
+  color: #667eea;
+}
+
+.tool-card p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.tool-card ul {
+  margin: 12px 0 0 0;
+  padding-left: 20px;
+}
+
+.tool-card li {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* Trouble Card */
+.trouble-card {
+  background: #fff8e1;
+  border-left: 4px solid #ffc107;
+  padding: 16px;
+  border-radius: 6px;
+  margin: 12px 0;
+}
+
+.trouble-card h4 {
+  color: #f57f17;
+  margin: 0 0 8px 0;
+}
+
+.trouble-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Keyboard Shortcuts */
+.shortcuts-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+.shortcuts-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+kbd {
+  background: #333;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-family: "Courier New", monospace;
+  font-weight: 600;
+  display: inline-block;
+  min-width: 40px;
+  text-align: center;
+}
+
+/* Note Styling */
+.note {
+  background: #e3f2fd;
+  border-left: 4px solid #667eea;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #1565c0;
+  margin: 15px 0;
+}
+
+/* Footer */
+.help-footer {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 2px solid #e0e0e0;
+  color: #999;
+  font-size: 13px;
+}
+
+.help-footer p {
+  margin: 6px 0;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+   ================================ */
+
+@media (max-width: 768px) {
+  .help-container {
+    padding: 25px;
+  }
+
+  .help-content h1 {
+    font-size: 26px;
+    margin-bottom: 25px;
+  }
+
+  .help-content h2 {
+    font-size: 20px;
+    margin: 30px 0 15px 0;
+  }
+
+  .help-content h3 {
+    font-size: 16px;
+  }
+
+  .help-section {
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+  }
+
+  .tool-card {
+    padding: 15px;
+    margin: 12px 0;
+  }
+
+  .help-section p,
+  .help-section li {
+    font-size: 14px;
+  }
+
+  .trouble-card {
+    padding: 12px;
+    margin: 10px 0;
+  }
+
+  .shortcuts-list li {
+    font-size: 13px;
+  }
+
+  kbd {
+    padding: 3px 6px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .help-page {
+    padding: 15px;
+  }
+
+  .help-container {
+    padding: 15px;
+    border-radius: 8px;
+  }
+
+  .help-content h1 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .help-content h2 {
+    font-size: 18px;
+    margin: 25px 0 12px 0;
+    padding-bottom: 8px;
+  }
+
+  .help-content h3 {
+    font-size: 15px;
+  }
+
+  .help-content h4 {
+    font-size: 14px;
+  }
+
+  .help-section {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+  }
+
+  .help-section p,
+  .help-section li {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .tool-card {
+    padding: 12px;
+    margin: 10px 0;
+  }
+
+  .tool-card p,
+  .tool-card li {
+    font-size: 13px;
+  }
+
+  .trouble-card {
+    padding: 10px;
+    margin: 8px 0;
+  }
+
+  .trouble-card h4 {
+    font-size: 13px;
+  }
+
+  .trouble-card p {
+    font-size: 12px;
+  }
+
+  .note {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .shortcuts-list li {
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  kbd {
+    min-width: 35px;
+    padding: 2px 4px;
+    font-size: 10px;
+  }
+
+  .help-footer {
+    font-size: 12px;
+    margin-top: 30px;
+  }
+
+  .help-footer p {
+    margin: 4px 0;
+  }
+}
